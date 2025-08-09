@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Typing Speed Tester — 30s WPM Test</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="card">
+    <div class="header">
+      <h1>Typing Speed Tester — 30-second WPM Test</h1>
+      <div class="controls">
+        <div class="meta">
+          <div class="small">Time</div>
+          <div class="timer" id="timer">30s</div>
+        </div>
+        <button id="startBtn">Start Test</button>
+        <button class="ghost" id="resetBtn">Reset</button>
+      </div>
+    </div>
+
+    <div class="content">
+      <div>
+        <div class="prompt" id="prompt">Loading text...</div>
+
+        <div class="inputArea" style="margin-top:12px">
+          <textarea id="typingArea" placeholder="Click 'Start Test' to begin" disabled></textarea>
+          <div style="display:flex;justify-content:space-between;align-items:center">
+            <div class="small">Type the text above as accurately as you can. Errors are highlighted in red.</div>
+            <div>
+              <button class="copyBtn" id="changeText">Change text</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div>
+        <div class="stats">
+          <div class="statRow"><div class="small">Words per minute (WPM)</div><div class="big" id="wpm">0</div></div>
+          <div class="statRow"><div class="small">Raw characters</div><div id="chars">0</div></div>
+          <div class="statRow"><div class="small">Correct chars</div><div id="correctChars">0</div></div>
+          <div class="statRow"><div class="small">Accuracy</div><div id="accuracy">0%</div></div>
+          <div class="statRow"><div class="small">Errors</div><div id="errors" class="bad">0</div></div>
+        </div>
+
+        <div style="height:14px"></div>
+
+        <div class="stats">
+          <div class="small" style="margin-bottom:8px">Best results</div>
+          <div class="statRow"><div class="small">Best WPM (this session)</div><div id="best" class="good">0</div></div>
+          <div class="statRow"><div class="small">Last test</div><div id="last">—</div></div>
+        </div>
+
+        <div class="footer">
+          <div class="notes">Tip: Use a real keyboard, and don't worry about mistakes — speed will improve with practice.</div>
+          <div class="actions">
+            <button id="saveBtn" class="ghost">Save Result</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
